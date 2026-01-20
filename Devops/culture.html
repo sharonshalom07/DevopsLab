@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kanyakumari | Culture & Heritage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #fafafa;
+      color: #333;
+      line-height: 1.8;
+    }
+
+    .hero {
+      height: 80vh;
+      background: linear-gradient(
+          rgba(0, 0, 0, 0.45),
+          rgba(0, 0, 0, 0.45)
+        ),
+        url("kanyakumari.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 3.5rem;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    section h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 2.2rem;
+      color: #b22222;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      font-size: 1.05rem;
+      color: #444;
+    }
+
+    .culture-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .culture-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease;
+    }
+
+    .culture-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .culture-card h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #005f73;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <div>
+      <h1>Kanyakumari</h1>
+      <p>
+        Where three seas meet, cultures blend, and spirituality flows
+        through everyday life.
+      </p>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+
+    <section>
+      <h2>About the Region</h2>
+      <p>
+        Kanyakumari, the southernmost tip of India, is a land of harmony
+        where the Arabian Sea, Bay of Bengal, and Indian Ocean converge.
+        Known for its spiritual depth, coastal beauty, and cultural
+        diversity, the district reflects a unique blend of Tamil,
+        Kerala, and colonial influences.
+      </p>
+    </section>
+
+    <section>
+      <h2>Cultural Identity</h2>
+
+      <div class="culture-grid">
+        <div class="culture-card">
+          <h3>Language & People</h3>
+          <p>
+            Tamil is the primary language, enriched with regional dialects.
+            The people of Kanyakumari are known for their warmth, discipline,
+            and deep respect for tradition and education.
+          </p>
+        </div>
+
+        <div class="culture-card">
+          <h3>Spiritual Heritage</h3>
+          <p>
+            The famous Kumari Amman Temple, Vivekananda Rock Memorial,
+            and Thiruvalluvar Statue symbolize faith, philosophy,
+            and national pride.
+          </p>
+        </div>
+
+        <div class="culture-card">
+          <h3>Festivals</h3>
+          <p>
+            Pongal, Navaratri, Christmas, and Easter are celebrated
+            with equal enthusiasm, showcasing the religious harmony
+            of the region.
+          </p>
+        </div>
+
+        <div class="culture-card">
+          <h3>Food & Lifestyle</h3>
+          <p>
+            Cuisine blends Tamil and Kerala flavors, with rice, coconut,
+            seafood, and spices forming the heart of everyday meals.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Why It Matters to Me</h2>
+      <p>
+        Growing up in Kanyakumari means being shaped by the sea,
+        guided by spiritual values, and inspired by diversity.
+        The culture teaches patience, resilience, and respect
+        for nature and humanity.
+      </p>
+    </section>
+
+  </div>
+
+  <footer>
+    © 2026 | Culture of Kanyakumari, Tamil Nadu
+  </footer>
+
+</body>
+</html>
