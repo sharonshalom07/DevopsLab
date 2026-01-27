@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .contact-container {
+      background: #ffffff;
+      width: 100%;
+      max-width: 900px;
+      border-radius: 16px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+    }
+
+    .contact-info {
+      background: #f5f7ff;
+      padding: 40px;
+    }
+
+    .contact-info h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #2575fc;
+    }
+
+    .contact-info p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 25px;
+      line-height: 1.7;
+    }
+
+    .info-box {
+      margin-bottom: 20px;
+    }
+
+    .info-box span {
+      font-weight: 600;
+      color: #333;
+    }
+
+    .contact-form {
+      padding: 40px;
+    }
+
+    .contact-form h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #6a11cb;
+    }
+
+    form input,
+    form textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+
+    form textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    form button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: linear-gradient(135deg, #2575fc, #6a11cb);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+    }
+
+    form button:hover {
+      opacity: 0.9;
+    }
+
+    @media (max-width: 768px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contact-container">
+
+    <!-- LEFT INFO SECTION -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>
+        Feel free to reach out for collaborations, project discussions,
+        or just to say hello. I’m always open to new ideas and connections.
+      </p>
+
+      <div class="info-box">
+        <span>Email:</span>
+        <p>yourname@email.com</p>
+      </div>
+
+      <div class="info-box">
+        <span>Phone:</span>
+        <p>+91 9XXXXXXXXX</p>
+      </div>
+
+      <div class="info-box">
+        <span>Location:</span>
+        <p>Kanyakumari, Tamil Nadu, India</p>
+      </div>
+    </div>
+
+    <!-- RIGHT FORM SECTION -->
+    <div class="contact-form">
+      <h2>Contact Form</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>
